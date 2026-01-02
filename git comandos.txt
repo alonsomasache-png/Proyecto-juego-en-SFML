@@ -1,0 +1,9 @@
+git init
+git status -s
+
+Someter a seguimiento: git add archivo.ext
+Ahora el archivo está en el staging area (área de ensayo)
+
+git commit -m "Descripcion"
+
+git log --oneline
